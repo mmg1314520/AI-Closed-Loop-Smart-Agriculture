@@ -1,0 +1,2 @@
+CMakeFiles/appone.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_one.cpp.obj: \
+ D:\TI\esp32_demo\spi_touch\qt\one\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_one.cpp

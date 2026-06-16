@@ -1,0 +1,14 @@
+-rootPath
+D:/TI/esp32_demo/spi_touch/qt/one
+-cmake-output
+-output-file
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/qml_imports/appone_conf.cmake
+-importPath
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug
+-importPath
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/one
+-importPath
+C:/Qt/6.11.1/mingw_64/qml
+-qrcFiles
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_one.qrc
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appone_raw_qml_0.qrc

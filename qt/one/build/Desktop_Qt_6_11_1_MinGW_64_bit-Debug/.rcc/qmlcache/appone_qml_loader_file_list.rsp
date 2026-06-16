@@ -1,0 +1,5 @@
+--resource
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_one.qrc
+--resource
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appone_raw_qml_0.qrc
+/qt/qml/one/Main.qml

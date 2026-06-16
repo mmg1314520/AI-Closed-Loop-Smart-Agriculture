@@ -1,0 +1,2 @@
+source D:/TI/esp32_demo/spi_touch/spi_touch/build/gdbinit/symbols
+source D:/TI/esp32_demo/spi_touch/spi_touch/build/gdbinit/connect

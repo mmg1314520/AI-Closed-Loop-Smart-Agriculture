@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/one/">
+    <file alias="Main.qml">D:/TI/esp32_demo/spi_touch/qt/one/Main.qml</file>
+  </qresource>
+</RCC>
+

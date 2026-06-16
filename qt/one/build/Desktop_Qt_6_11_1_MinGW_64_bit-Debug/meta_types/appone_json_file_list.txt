@@ -1,0 +1,2 @@
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appone_autogen/include/../EWIEGA46WW/moc_appcontroller.cpp.json
+D:/TI/esp32_demo/spi_touch/qt/one/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appone_autogen/include/../EWIEGA46WW/moc_controlmodel.cpp.json

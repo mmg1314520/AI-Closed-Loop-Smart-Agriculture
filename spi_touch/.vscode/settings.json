@@ -1,0 +1,15 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.buildPath": "${workspaceFolder}/build",
+  "idf.espIdfPathWin": "d:\\software\\esp_idf\\esp_vscode2\\v5.2\\esp-idf",
+  "idf.pythonInstallPath": "d:\\software\\esp_tools_path\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM20",
+  "idf.toolsPathWin": "d:\\software\\esp_tools_path",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.flashType": "UART"
+}

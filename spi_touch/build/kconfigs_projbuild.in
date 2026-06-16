@@ -1,0 +1,7 @@
+source "D:/software/esp_idf/esp_vscode2/v5.2/esp-idf/components/bootloader/Kconfig.projbuild"
+source "D:/software/esp_idf/esp_vscode2/v5.2/esp-idf/components/esp_app_format/Kconfig.projbuild"
+source "D:/software/esp_idf/esp_vscode2/v5.2/esp-idf/components/esp_rom/Kconfig.projbuild"
+source "D:/software/esp_idf/esp_vscode2/v5.2/esp-idf/components/esptool_py/Kconfig.projbuild"
+source "D:/software/esp_idf/esp_vscode2/v5.2/esp-idf/components/partition_table/Kconfig.projbuild"
+source "D:/TI/esp32_demo/spi_touch/spi_touch/main/Kconfig.projbuild"
+source "D:/TI/esp32_demo/spi_touch/spi_touch/managed_components/atanisoft__esp_lcd_touch_xpt2046/Kconfig.projbuild"
